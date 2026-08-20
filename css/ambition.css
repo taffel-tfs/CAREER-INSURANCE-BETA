@@ -1,0 +1,235 @@
+/* ============================================================
+   AMBITION AND OTHER ADDICTIONS — zine layer
+   Sits on top of base.css. Whole Earth Catalog "access to tools"
+   ethos filtered through riot-grrrl collage: grain, tape, marker,
+   torn edges. Louder than the TFS shell it lives inside.
+   ============================================================ */
+
+.ambition-page {
+  background:
+    radial-gradient(rgba(28,26,24,0.035) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+.amb-mark { font-family: 'Permanent Marker', cursive; }
+.amb-hand { font-family: 'Caveat', cursive; }
+
+/* ── ZINE HERO ── */
+.amb-hero {
+  padding: 150px 40px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+.amb-kicker-tag {
+  display: inline-block;
+  font-family: 'Caveat', cursive;
+  font-size: 1.4rem;
+  color: var(--blush);
+  transform: rotate(-3deg);
+  margin-bottom: 14px;
+}
+.amb-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: 1.05;
+  color: var(--ink);
+  max-width: 880px;
+  margin-bottom: 10px;
+}
+.amb-hero h1 .highlight {
+  background: linear-gradient(180deg, transparent 62%, var(--gold-lt) 62%);
+  font-style: normal;
+}
+.amb-hero .lead {
+  font-size: clamp(1.02rem, 1.6vw, 1.2rem);
+  color: var(--body);
+  max-width: 620px;
+  line-height: 1.75;
+  margin-top: 24px;
+}
+.tape {
+  position: absolute;
+  width: 90px;
+  height: 28px;
+  background: rgba(212,135,122,0.35);
+  border: 1px solid rgba(212,135,122,0.5);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+/* ── SCRAWL DIVIDER ── */
+.scrawl-divider {
+  text-align: center;
+  padding: 10px 40px 0;
+}
+.scrawl-divider span {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  color: var(--gold);
+  display: inline-block;
+  transform: rotate(-2deg);
+}
+
+/* ── COLLAGE MASTHEAD STRIP ── */
+.masthead-strip {
+  border-top: 2px dashed var(--rule);
+  border-bottom: 2px dashed var(--rule);
+  padding: 28px 40px;
+  overflow: hidden;
+}
+.masthead-track {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.masthead-track span {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 0.95rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.masthead-track span:nth-child(3n) { transform: rotate(-2deg); color: var(--blush); }
+.masthead-track span:nth-child(3n+1) { transform: rotate(1.5deg); color: var(--forest); }
+
+/* ── ESSAY / ISSUE CARDS ── */
+.zine-grid {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+@media (max-width: 900px) { .zine-grid { grid-template-columns: 1fr; } }
+.zine-card {
+  background: var(--warm);
+  border: 1px solid var(--ink);
+  padding: 30px 26px 26px;
+  position: relative;
+  transform: rotate(-0.6deg);
+}
+.zine-card:nth-child(2) { transform: rotate(0.5deg); }
+.zine-card:nth-child(3) { transform: rotate(-0.3deg); }
+.zine-card::before {
+  content: '';
+  position: absolute;
+  top: -10px; left: 24px;
+  width: 60px; height: 20px;
+  background: rgba(184,149,90,0.3);
+  border: 1px solid rgba(184,149,90,0.5);
+  transform: rotate(-4deg);
+}
+.zine-card .issue-no {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  color: var(--blush);
+  margin-bottom: 10px;
+  display: block;
+}
+.zine-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+.zine-card p {
+  font-size: 0.92rem;
+  color: var(--body);
+  line-height: 1.6;
+}
+
+/* ── TIER TABLE (as torn cards) ── */
+.tier-grid {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 900px) { .tier-grid { grid-template-columns: 1fr; } }
+.tier-card {
+  background: white;
+  border: 2px solid var(--ink);
+  padding: 34px 28px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.tier-card.founding {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.tier-card.founding .tier-price,
+.tier-card.founding .tier-name { color: var(--gold-lt); }
+.tier-card.founding p, .tier-card.founding li { color: rgba(253,250,245,0.75); }
+.tier-stamp {
+  position: absolute;
+  top: -14px; right: 18px;
+  font-family: 'Caveat', cursive;
+  font-size: 1.15rem;
+  color: var(--blush);
+  background: var(--paper);
+  padding: 2px 10px;
+  border: 1px solid var(--blush);
+  border-radius: 100px;
+  transform: rotate(4deg);
+}
+.tier-name {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 1.15rem;
+  color: var(--forest);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+.tier-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+.tier-price small { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 0.85rem; color: var(--muted); }
+.tier-card ul { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; flex-grow: 1; }
+.tier-card li {
+  font-size: 0.92rem;
+  color: var(--body);
+  padding-left: 18px;
+  position: relative;
+  line-height: 1.5;
+}
+.tier-card li::before { content: '✦'; position: absolute; left: 0; color: var(--gold); font-size: 0.8rem; }
+
+/* ── PULL QUOTE ── */
+.pull-quote {
+  margin: 64px auto 0;
+  max-width: 780px;
+  text-align: center;
+  padding: 48px 20px;
+  border-top: 2px dashed var(--rule);
+  border-bottom: 2px dashed var(--rule);
+}
+.pull-quote p {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  color: var(--ink);
+  line-height: 1.4;
+}
+.pull-quote span {
+  display: inline-block;
+  margin-top: 18px;
+  font-family: 'Caveat', cursive;
+  font-size: 1.2rem;
+  color: var(--blush);
+  transform: rotate(-2deg);
+}
+
+@media (max-width: 600px) {
+  .amb-hero { padding: 130px 20px 40px; }
+}

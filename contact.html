@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — The Finishing School</title>
+  <meta name="description" content="Book a negotiation session, career strategy intensive, or workshop for your team. Let's talk." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 72px;
+      align-items: start;
+    }
+    @media (max-width: 800px) { .contact-grid { grid-template-columns: 1fr; gap: 8px; } }
+    .contact-side { padding-top: 4px; }
+    .contact-side h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .contact-side p { font-size: 0.95rem; color: var(--body); margin-bottom: 28px; line-height: 1.65; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">The Finishing School</a>
+    <div class="nav-links">
+      <a href="coaching.html">Coaching</a>
+      <a href="ambition.html">Ambition and Other Addictions</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Book a Session →</a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <span class="page-kicker">Contact</span>
+    <h1>Let's talk.</h1>
+    <p class="lead">Tell us what you need — a session this week, a longer engagement, or a workshop for your team — and we'll follow up within one business day.</p>
+  </div>
+
+  <!-- FORM -->
+  <section style="padding-top:20px;">
+    <div class="contact-grid">
+      <form class="form-wrap" style="margin-top:0;" action="mailto:alison@thefinishingschool.co" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-row">
+          <label for="need">What do you need help with?</label>
+          <select id="need" name="need" required>
+            <option value="">Select one...</option>
+            <option value="negotiation">Negotiation</option>
+            <option value="career-strategy">Career Strategy</option>
+            <option value="workshop">Workshop for my team</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="details">Tell us a bit more</label>
+          <textarea id="details" name="details" placeholder="What's the situation, and when do you need help by?"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send →</button>
+      </form>
+
+      <div class="contact-side">
+        <div class="direct-book" style="margin-top:0;">
+          <h4>Negotiating this week?</h4>
+          <p>Last-minute sessions are available. Book directly and we'll find the soonest slot.</p>
+          <a href="#" class="btn-primary" style="margin-right:0;">Book a Last-Minute Session →</a>
+        </div>
+        <h4>Prefer email?</h4>
+        <p>Reach us directly at <a href="mailto:alison@thefinishingschool.co" style="color:var(--forest);">alison@thefinishingschool.co</a>.</p>
+        <h4>Bringing us to your company?</h4>
+        <p>Select "Workshop for my team" above and include your group size, format preference, and timeline — see <a href="coaching.html#teams" style="color:var(--forest);">what's included</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">The Finishing School</span>
+    <p class="footer-tagline">"Women who open doors for other women will have doors opened for them."</p>
+    <div class="footer-links">
+      <a href="coaching.html">Coaching</a>
+      <a href="ambition.html">Ambition and Other Addictions</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://linkedin.com/in/alisontaffel" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="footer-fine">&copy; 2026 The Finishing School. Pricing subject to change.</p>
+  </footer>
+
+</body>
+</html>
